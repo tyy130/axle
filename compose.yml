@@ -1,0 +1,12 @@
+services:
+  axle:
+    container_name: axle
+    build: .
+    env_file: .env
+    restart: unless-stopped
+    networks:
+      - edge
+
+networks:
+  edge:
+    external: true
